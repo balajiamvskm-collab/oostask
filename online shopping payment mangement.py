@@ -33,7 +33,7 @@ net_banking = NetBanking()
 payment_mode=input("Enter the payment mode(upi,netbanking,creditcard):")
 if payment_mode.lower()== "upi":
     upi.display_message()
-    final_amount = upi.process_payment(amount)
+    final_amount = upi.process_payment(aupit)
     print("UPI final amount:", final_amount)
 elif payment_mode.lower() == "creditcard":
     credit_card.display_message()
